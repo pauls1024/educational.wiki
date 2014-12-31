@@ -8,7 +8,7 @@ Raspberry Pi :
 Programming Tools:
 + scratch
 + [[scratchGPIO]]
-+ python3 idle
++ python3 idle [[python.gpio]]
 + ruby kidsruby + shoes
 + javascript node.js
 
