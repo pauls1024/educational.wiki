@@ -1,0 +1,29 @@
+Welcome to the educational wiki!
+
+I am hoping to put together some pieces of code and some documentation of ideas.  I intend to use this stuff to help kids at some local schools to begin to explore and understand computing and electronics, with a bit of science, maths and engineering thrown in for good measure... 
+
+Raspberry Pi : 
+getting started with a new sd card PiInstall
+
+Programming Tools:
+python3 idle
+ruby kidsruby + shoes
+javascript node.js
+
+Real World Interaction:
+Raspberry Pi GPIO 
+Sensing : Switch, Ultrasound, Attitude,
+Doing - Actuators : Motors, Relays, Lights, Sounds, 
+Controllers : Android, 
+
+Modelling:
+Lego
+Kinex
+ABS Plastic
+
+Electronics:
+Bench Power Supply
+BreadBoard Experiments
+
+
+ 
