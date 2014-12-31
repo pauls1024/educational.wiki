@@ -21,3 +21,6 @@ while True:
 
 GPIO.cleanup()
 ```
+
+Pin numbering is a bit confusing so might be easier to tell pyton to use the Pi header numbering instead of the BCM chip numbering ... or print out the names on a bit of paper and stick it to the Pi header..
+ref [[http://www.doctormonk.com/2013/02/raspberry-pi-and-breadboard-raspberry.html]]
