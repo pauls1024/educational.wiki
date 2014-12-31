@@ -4,6 +4,7 @@ I am hoping to put together some pieces of code and some documentation of ideas.
 
 Raspberry Pi : 
 + getting started with a new sd card [[PiInstall]]
++ [[connectivity]]
 
 Programming Tools:
 + scratch
