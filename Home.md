@@ -6,24 +6,31 @@ Raspberry Pi :
 + getting started with a new sd card PiInstall
 
 Programming Tools:
++ scratch
 + python3 idle
 + ruby kidsruby + shoes
 + javascript node.js
 
 Real World Interaction:
-Raspberry Pi GPIO 
-Sensing : Switch, Ultrasound, Attitude,
-Doing - Actuators : Motors, Relays, Lights, Sounds, 
-Controllers : Android, 
++ Raspberry Pi GPIO 
++ Sensing : Switch, Ultrasound, Attitude,
++ Doing - Actuators : Motors, Relays, Lights, Sounds, 
++ Controllers : Android, 
 
 Modelling:
-Lego
-Kinex
-ABS Plastic
++ Lego
++ Kinex
++ ABS Plastic
 
 Electronics:
-Bench Power Supply
-BreadBoard Experiments
++ Bench Power Supply
++ BreadBoard Experiments
 
-
+Games:
++ pygame
  
+
+Northern Ireland Schools Curriculum
++ Using ICT
++ World around Us
++ Science and Technology
