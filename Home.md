@@ -10,7 +10,7 @@ Programming Tools:
 + [[scratchGPIO]]
 + python3 idle [[python.gpio]]
 + ruby kidsruby + shoes
-+ javascript node.js
++ javascript node.js [[javascript]]
 
 Real World Interaction:
 + Raspberry Pi [[GPIO]] 
