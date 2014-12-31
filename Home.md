@@ -12,7 +12,7 @@ Programming Tools:
 + ruby kidsruby + shoes [[ruby]]
 + javascript node.js [[javascript]]
 
-Real World Interaction:
+Real World Interaction, Physical Commputing:
 + Raspberry Pi [[GPIO]] 
 + Sensing : Switch, Ultrasound, Attitude,
 + Doing - Actuators : Motors, Relays, Lights, Sounds, 
