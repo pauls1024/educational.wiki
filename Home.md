@@ -13,7 +13,7 @@ Programming Tools:
 + javascript node.js
 
 Real World Interaction:
-+ Raspberry Pi GPIO 
++ Raspberry Pi [[GPIO]] 
 + Sensing : Switch, Ultrasound, Attitude,
 + Doing - Actuators : Motors, Relays, Lights, Sounds, 
 + Controllers : Android, 
