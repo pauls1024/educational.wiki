@@ -26,6 +26,7 @@ Modelling:
 Electronics:
 + Bench Power Supply
 + BreadBoard Experiments
++PCB printing [[http://fritzing.org/services/]]
 
 Games:
 + pygame
