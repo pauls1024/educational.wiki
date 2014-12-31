@@ -26,3 +26,4 @@ Pin numbering is a bit confusing so might be easier to tell pyton to use the Pi 
 ref [[http://www.doctormonk.com/2013/02/raspberry-pi-and-breadboard-raspberry.html]]
 
 general python tutorial for GCSE [[http://usingpython.com/]]
+and another one [[http://learnpythonthehardway.org/book/]]
