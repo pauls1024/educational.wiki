@@ -9,7 +9,7 @@ Programming Tools:
 + scratch
 + [[scratchGPIO]]
 + python3 idle [[python.gpio]]
-+ ruby kidsruby + shoes
++ ruby kidsruby + shoes [[ruby]]
 + javascript node.js [[javascript]]
 
 Real World Interaction:
