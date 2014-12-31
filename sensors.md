@@ -9,4 +9,5 @@ Sensors include:
 + water level
 + humidity
 + microphone
-+ 
++ light level (LDR)
++ iR
