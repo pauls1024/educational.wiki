@@ -1,0 +1,2 @@
+http://makezineblog.files.wordpress.com/2014/02/gpio-descriptions.png![](http://makezineblog.files.wordpress.com/2014/02/gpio-descriptions.png)
+from [[http://pihw.wordpress.com/2013/01/30/sometimes-it-can-be-simple/]]
