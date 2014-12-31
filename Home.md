@@ -14,7 +14,7 @@ Programming Tools:
 
 Real World Interaction, Physical Commputing:
 + Raspberry Pi [[GPIO]] 
-+ Sensing : Switch, Ultrasound, Attitude,
++ Sensing : Switch, Ultrasound, Attitude, [[sensors]]
 + Doing - Actuators : Motors, Relays, Lights, Sounds, 
 + Controllers : Android, 
 
