@@ -32,7 +32,7 @@ Games:
 + pygame
  
 
-Northern Ireland Schools Curriculum
+Northern Ireland Schools Curriculum [[http://www.nicurriculum.org.uk/]]
 + [[http://www.nicurriculum.org.uk/docs/key_stages_1_and_2/northern_ireland_curriculum_primary.pdf]]
 + Using ICT
 + World around Us
