@@ -3,4 +3,4 @@
 
 from [[http://pihw.wordpress.com/2013/01/30/sometimes-it-can-be-simple/]]
 
-Note ther is also a ModelB+ ... I don't have any of them yet.
+Note there is also a ModelB+ ... I don't have any of them yet.
