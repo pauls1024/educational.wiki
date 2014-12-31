@@ -22,4 +22,10 @@ sudo umount /dev/mmcblk0p1
 
 Make sure the power to the Raspberry Pi is unplugged or off.  Insert the new SD card and then power on.
 Select Raspbian as the Operating System to Install.
-In configuration screens I set the timezone to Belfast, and CPU Overclock to moderate
+In configuration screens I set the timezone to Belfast, and CPU Overclock to moderate, I set it to boot into the X GUI environment.
+
+When first boot is complete go to the TerminalLXC and then 
+```
+apt-get update
+apt-get upgrade
+```
