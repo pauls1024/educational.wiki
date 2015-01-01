@@ -27,3 +27,7 @@ ref [[http://www.doctormonk.com/2013/02/raspberry-pi-and-breadboard-raspberry.ht
 
 general python tutorial for GCSE [[http://usingpython.com/]]
 and another one [[http://learnpythonthehardway.org/book/]]
+
+python gui programming kivy looks interesting ... but only python2 can be packaged and deployed to android.
+[[http://karanbalkar.com/tag/kivy/]]
+[[http://kivy.org/#home]]
