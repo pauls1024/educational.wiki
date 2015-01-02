@@ -9,3 +9,5 @@
 Interesting idea to save lugging screens around ... the school has IPads.  Can I use VNC (tightvncserver) on the Raspberry Pi to transmit the screen to the IPad over wifi?
 [[http://www.raspberrypi.org/forums/viewtopic.php?f=29&t=89284&sid=2be96b1b116a306efff3a480d604f585&start=25]]
   I think a usb keyboard and mouse would offer more control and be a better experience so vnc needs to share the local 5900 session I think. 
+
+Turns out tightvncserver does not share the :0 working desktop ... if you want to use the ipad as a screen and still use a phyical usb keyboard and mouse then try x11vnc as the server on the Pi [[http://www.codeclinic.de/2014/01/raspberry-pi-setting-vnc-raspbian-pt2/]]
