@@ -11,3 +11,8 @@ Interesting idea to save lugging screens around ... the school has IPads.  Can I
   I think a usb keyboard and mouse would offer more control and be a better experience so vnc needs to share the local 5900 session I think. 
 
 Turns out tightvncserver does not share the :0 working desktop ... if you want to use the ipad as a screen and still use a phyical usb keyboard and mouse then try x11vnc as the server on the Pi [[http://www.codeclinic.de/2014/01/raspberry-pi-setting-vnc-raspbian-pt2/]]
+
+Eureka... using x11vnc on the Raspberry Pi and  MochaVNC lite on the ipad I can have a headless Raspberry Pi with a local usb keyboard and mouse, and use the ipad as a screen.  The cursor shows up on the Ipad when you configure "local mouse" off.  IDLE and Scratch seem to be quite usable, and local programs control the GPIO just fine ....
+```
+x11vnc -forever --usepw -display :0 -ultrafilexfer
+```
