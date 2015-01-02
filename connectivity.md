@@ -5,3 +5,7 @@
 + I2C 
 + usb console [[https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview]]
 
+
+Interesting idea to save lugging screens around ... the school has IPads.  Can I use VNC (tightvncserver) on the Raspberry Pi to transmit the screen to the IPad over wifi?
+[[http://www.raspberrypi.org/forums/viewtopic.php?f=29&t=89284&sid=2be96b1b116a306efff3a480d604f585&start=25]]
+  I think a usb keyboard and mouse would offer more control and be a better experience so vnc needs to share the local 5900 session I think. 
