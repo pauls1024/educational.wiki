@@ -16,3 +16,6 @@ Eureka... using **x11vnc** on the Raspberry Pi and  **MochaVNC lite** on the ipa
 ```
 x11vnc -forever --usepw -display :0 -ultrafilexfer
 ```
+
+and here is an interesting like describing using an android tablet as a Raspbian screen :[[http://blog.mohammedlakkadshaw.com/Android_as_display.html#.VKe5ziusXD4]]
+use** pocketvnc** on android and **x11vnc** on the Pi server.
