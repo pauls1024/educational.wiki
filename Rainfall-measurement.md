@@ -42,9 +42,9 @@ Can we automate?
 * Teacher Notes
 * Worksheet
 
-1. Make an Electrical Circuit to turn on a bulb
+1. Use a battery pack, bulb, and connectors to light the bulb
 1. Add a switch to your circuit so you can turn the light on and off
-1. Can you find out which of the materials are conductive : tin foil, pencil, your finger
+1. Can you find out which of the materials are conductive.  Hint: if you put them in your circuit does the bulb still light up : tin foil, pencil, your finger
 1. Can you make a switch
 1. Sketch your switch ideas
 
