@@ -18,11 +18,9 @@ Can we automate?
 * 3 activity areas, 2 groups at each, 1 for each problem area
 
 ## Plan Timing Session 1
-13:30 -13:45 Intoduction, Engineering, Challenge Outline, Activity Areas, Safety and Risk Assessment
-
-13:45 -14:30 3 x 15 min slots rotate (Machine, Switch, Compute)
-
-14:30 -14:45 Review discovery.
+* 13:30 -13:45 Introduction, Engineering, Challenge Outline, Activity Areas, Safety and Risk Assessment
+* 13:45 -14:30 3 x 15 min slots rotate (Machine, Switch, Compute)
+* 14:30 -14:45 Review discovery.
 
 
 
