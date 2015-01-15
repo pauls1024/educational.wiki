@@ -41,6 +41,7 @@ Can we automate?
 * Resources : bulb, battery, switch, foil, blunt nail, pencil, plastic, clothes peg
 * Teacher Notes
 * Worksheet
+
 1. Make an Electrical Circuit to turn on a bulb
 1. Add a switch to your circuit so you can turn the light on and off
 1. Can you find out which of the materials are conductive : tin foil, pencil, your finger
