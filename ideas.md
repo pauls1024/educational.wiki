@@ -5,3 +5,5 @@
 + remote contol vehicle
 + reaction timer game
 ...
+
+Visits to Dromore Rd Primary School : [[Rainfall measurement]]
