@@ -10,12 +10,12 @@ Can we automate?
 3. Compute : Can a computer count the number of times a circuit is turned on?
 
 ## Plan Structure
-*2 x sessions each lasting 75 mins.
-*Number of participants : Group of 18 kids.
-*Age / Year groups : P4 & P5
-*2 staff ... ie activity needs to be discovery / pupil lead.
-*6 groups of 3.
-*3 activity areas, 2 groups at each, 1 for each problem area
+* 2 x sessions each lasting 75 mins.
+* Number of participants : Group of 18 kids.
+* Age / Year groups : P4 & P5
+* 2 staff ... ie activity needs to be discovery / pupil lead.
+* 6 groups of 3.
+* 3 activity areas, 2 groups at each, 1 for each problem area
 
 ## Plan Timing Session 1
 13:30 -13:45 Intoduction, Engineering, Challenge Outline, Activity Areas, Safety and Risk Assessment
