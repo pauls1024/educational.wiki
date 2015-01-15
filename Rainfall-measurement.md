@@ -19,7 +19,9 @@ Can we automate?
 
 ## Plan Timing Session 1
 13:30 -13:45 Intoduction, Engineering, Challenge Outline, Activity Areas, Safety and Risk Assessment
+
 13:45 -14:30 3 x 15 min slots rotate (Machine, Switch, Compute)
+
 14:30 -14:45 Review discovery.
 
 
