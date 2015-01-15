@@ -27,6 +27,7 @@ Can we automate?
 * Resources : jug, funnel, bottle, tipping cup see-saw, water-wheel, scales, plastic ruler
 * Teacher Notes:
 * Worksheet
+
 1. How can we measure rainfall?
     1.1. What does 100ml of water look like?
     1.2. What does 100ml water weigh? __________________
