@@ -28,13 +28,12 @@ Can we automate?
 * Teacher Notes:
 * Worksheet
 1. How can we measure rainfall?
-1.1. What does 100ml of water look like?
-1.2. What does 100ml water weigh? __________________
-1.3. Put some water into the 1/2 bottle.  Measure the depth _______________mm
-1.4. Put another 100ml of water into the bottle.  Measure the depth now ____________mm
-1.5. Fill in the blanks.  We poured 100ml of water into the bottle and the depth increased by ___________ mm
-1.6. Rearrange the sentence above.  If _____________ mm of rain land in the bottle then we will have caught another 100 ml of water.
-
+    1.1. What does 100ml of water look like?
+    1.2. What does 100ml water weigh? __________________
+    1.3. Put some water into the 1/2 bottle.  Measure the depth _______________mm
+    1.4. Put another 100ml of water into the bottle.  Measure the depth now ____________mm
+    1.5. Fill in the blanks.  We poured 100ml of water into the bottle and the depth increased by ___________ mm
+    1.6. Rearrange the sentence above.  If _____________ mm of rain land in the bottle then we will have caught another 100 ml of water.
 2. Think about how to make a machine that can push a button when it collects 100ml of water, and then resets itself ready for the next go. Play with the see-saw like device, water wheel, scales etc and try to figure out how we could use them.  Sketch your ideas.
 
 ### Problem 2: Switch
