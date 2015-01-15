@@ -4,6 +4,7 @@
 + SPI serial
 + I2C 
 + usb console [[https://learn.adafruit.com/adafruits-raspberry-pi-lesson-5-using-a-console-cable/overview]]
++ [[VGA adapter to hdmi port]]
 
 
 Interesting idea to save lugging screens around ... the school has IPads.  Can I use VNC (tightvncserver) on the Raspberry Pi to transmit the screen to the IPad over wifi?
