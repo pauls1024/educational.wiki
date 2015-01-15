@@ -38,9 +38,14 @@ Can we automate?
 2. Think about how to make a machine that can push a button when it collects 100ml of water, and then resets itself ready for the next go. Play with the see-saw like device, water wheel, scales etc and try to figure out how we could use them.  Sketch your ideas.
 
 ### Problem 2: Switch
-* Resources
+* Resources : bulb, battery, switch, foil, blunt nail, pencil, plastic, clothes peg
 * Teacher Notes
 * Worksheet
+1. Make an Electrical Circuit to turn on a bulb
+1. Add a switch to your circuit so you can turn the light on and off
+1. Can you find out which of the materials are conductive : tin foil, pencil, your finger
+1. Can you make a switch
+1. Sketch your switch ideas
 
 
 ### Problem 3: Compute
