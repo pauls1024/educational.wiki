@@ -23,8 +23,20 @@ Can we automate?
 * 14:30 -14:45 Review discovery.
 
 
+### Problem 1: Machine
+* Resources
+* Teacher Notes
+* Worksheet
 
+### Problem 2: Switch
+* Resources
+* Teacher Notes
+* Worksheet
 
+### Problem 3: Compute
+* Resources
+* Teacher Notes
+* Worksheet
 
 
 
