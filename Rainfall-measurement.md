@@ -43,7 +43,7 @@ Can we automate?
     1. Play with the see-saw like device, water wheel, scales etc and try to figure out how we could use them.
     1. Sketch your ideas.
 
-### Problem 2: Switch : How can we turn a button press into a flow of electricity in a circuit?
+### Problem 2: Switch : How can we turn a button press into a flow of electricity round a circuit?
 * Resources : bulb, battery, switch, foil, blunt nail, pencil, plastic, clothes peg, paper-clip, wire, marble, wires, crocodile clips, paperclips.
 * Teacher Notes
 * Worksheet
@@ -55,16 +55,28 @@ Can we automate?
     1. can you make a press switch to turn the light on when you press it?
     1. can you make a press switch to turn the light off when you press it?
     1. can you make a switch that makes a light come on when you tilt it?
-    1.  
-1. Sketch your switch ideas
+    1. Sketch your switch ideas
 
 
 ### Problem 3: Compute : Can we make a computer count often a circuit is turned on?
-* Resources : Raspberry Pi, Breadboard with switch and LED, Scratch example program
+* Resources : Raspberry Pi, Breadboard with switch and LED, Scratch example program, screen, keybowrd, mouse, vga adpater,
 * Teacher Notes
 * Worksheet
 
-1. 
+1. Get test environment working:
+    1. is computer connected to screen, keyboard, and mouse?
+    1. are screen and computer turned on?
+    1. Run scratch ... click "ScratchGPIO6" icon on the desktop.
+    1. Load the example program: Click "File", then click "Open", click "DromoreRd", click "GPIOExample"
+    1. If you get really muddled up later on you can reopen this example program to start again and have another go.
+1. Look at the program and the board connected to the computer
+    1. pin8 of the computer is connected to the yellow wire and the switch.  What happens if you press the switch?
+    1. look at the program, watch Scratch to see what he says, watch the little light (LED) on the board.  Press the button a few more times
+    1. can you change the program so that the led only comes on for 1 second?
+    1. can you change the program so that Scratch changes costume when you press the button?
+    1. can you some code so that the timer is reset every 20 seconds?
+    1. can you change the code so that the counter is reset when the timer is reset?
+    1. can you add some code so that Scratch says "Ouch" if you press the button more than 10 times in 20 seconds?
 
 
 
