@@ -25,7 +25,7 @@ Can we automate?
 
 ### Problem 1: Machine :Can we press a button every time a certain amount of rain falls?
 * Resources : jug, funnel, bottle, tipping cup see-saw, water-wheel, scales, plastic ruler
-* Teacher Notes:
+* keywords: experiment, prototype, volume, density, rate, press, spin, balance, tip, rock, funnel, repeatable, calibrate
 * Worksheet
 
 1. How can we measure rainfall?
@@ -45,13 +45,13 @@ Can we automate?
 
 ### Problem 2: Switch : How can we turn a button press into a flow of electricity round a circuit?
 * Resources : bulb, battery, switch, foil, blunt nail, pencil, plastic, clothes peg, paper-clip, wire, marble, wires, crocodile clips, paperclips.
-* Teacher Notes
+* keywords : circuit, switch, conductor, experiment, test
 * Worksheet
 
 1. Use a battery pack, bulb, and connectors to light the bulb
 1. Add a switch to your circuit so you can turn the light on and off
-1. Can you find out which of the materials are conductive.  Hint: if you put them in your circuit does the bulb still light up : tin foil, pencil, your finger, clothes peg, marble
-1. Can you make a switch ... 
+1. Can you find out which of the objects are conductive.  Predict first, then test and see if you were right.  Hint: if you put them in your circuit does the bulb still light up : tin foil, pencil, your finger, clothes peg, marble
+1. Can you make a switch ... plan, then do, then review:
     1. can you make a press switch to turn the light on when you press it?
     1. can you make a press switch to turn the light off when you press it?
     1. can you make a switch that makes a light come on when you tilt it?
@@ -59,8 +59,8 @@ Can we automate?
 
 
 ### Problem 3: Compute : Can we make a computer count often a circuit is turned on?
-* Resources : Raspberry Pi, Breadboard with switch and LED, Scratch example program, screen, keybowrd, mouse, vga adpater,
-* Teacher Notes
+* Resources : Raspberry Pi, Breadboard with switch and LED, Scratch example program, screen, keyboard, mouse, vga-adapter,
+* keywords: program, switch, circuit, condition, if .. then ..., predictable, repeatable
 * Worksheet
 
 1. Get test environment working:
@@ -71,8 +71,9 @@ Can we automate?
     1. If you get really muddled up later on you can reopen this example program to start again and have another go.
 1. Look at the program and the board connected to the computer
     1. pin8 of the computer is connected to the yellow wire and the switch.  
-    1. pin11 of the computer is connectd to the little light (LED) on the board
+    1. pin11 of the computer is connected to the little light (LED) on the board
     1. Click the Green Flag to start the program.  The LED on the board should blink 3 times.  Can you find the section of the program that repeats 3 times to make the LED blink?
+    1. After the light finishes blinking there is a section of the program that runs forever.  Can you find it?
     1. What happens if you press the switch?
     1. look at the program, watch Scratch to see what he says, watch the little light (LED) on the board.  Press the button a few more times.
     1. can you change the program so that Scratch changes costume when you press the button, and changes back when you let go?
@@ -80,5 +81,4 @@ Can we automate?
     1. can you change the code so that the counter is reset when the timer is reset?
     1. can you add some code so that Scratch says "Ouch" if you press the button more than 10 times in 20 seconds?
     1. What else can you do ....
-
 
