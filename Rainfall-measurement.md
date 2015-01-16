@@ -23,7 +23,7 @@ Can we automate?
 * 14:30 -14:45 Review discovery.
 
 
-### Problem 1: Machine
+### Problem 1: Machine :Can we press a button every time a certain amount of rain falls?
 * Resources : jug, funnel, bottle, tipping cup see-saw, water-wheel, scales, plastic ruler
 * Teacher Notes:
 * Worksheet
@@ -43,7 +43,7 @@ Can we automate?
     1. Play with the see-saw like device, water wheel, scales etc and try to figure out how we could use them.
     1. Sketch your ideas.
 
-### Problem 2: Switch
+### Problem 2: Switch : How can we turn a button press into a flow of electricity in a circuit?
 * Resources : bulb, battery, switch, foil, blunt nail, pencil, plastic, clothes peg, paper-clip, wire, marble, wires, crocodile clips, paperclips.
 * Teacher Notes
 * Worksheet
@@ -59,7 +59,7 @@ Can we automate?
 1. Sketch your switch ideas
 
 
-### Problem 3: Compute
+### Problem 3: Compute : Can we make a computer count often a circuit is turned on?
 * Resources : Raspberry Pi, Breadboard with switch and LED, Scratch example program
 * Teacher Notes
 * Worksheet
