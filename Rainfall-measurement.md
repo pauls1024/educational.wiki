@@ -24,8 +24,8 @@ Can we automate?
 
 
 ### Problem 1: Machine :Can we press a button every time a certain amount of rain falls?
-* Resources : jug, funnel, bottle, tipping cup see-saw, water-wheel, scales, plastic ruler
-* keywords: experiment, prototype, volume, density, rate, press, spin, balance, tip, rock, funnel, repeatable, calibrate
+* Resources : jug, funnel, 2l drink bottle (halved), milk carton tipping cup see-saw, scales, plastic ruler
+* keywords: experiment, prototype, volume, density, rate, press, balance, tip, rock, funnel, repeatable, calibrate
 * Worksheet
 
 1. How can we measure rainfall?
@@ -39,8 +39,8 @@ Can we automate?
     1. Can you make one from the parts available?
     1. What happens when a bucket fills up?
     1. How much water do you need to add to a bucket to make it tip?
-2. Think about how to make a machine that can push a button every whenever 100ml of water is poured onto it.
-    1. Play with the see-saw like device, water wheel, scales etc and try to figure out how we could use them.
+2. Think about how to make the seesaw that push a button every whenever it rocks.
+    1. Play with the see-saw like device
     1. Sketch your ideas.
 
 ### Problem 2: Switch : How can we turn a button press into a flow of electricity round a circuit?
