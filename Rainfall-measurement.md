@@ -5,9 +5,9 @@ We'll probably forget to take most of the measurements.
 Can we automate?
 
 ## Break down the Problem into Smaller/Easier Problems:
-1. Machine : Can we press a button every time a certain amount of rain falls?
-2. Switch : How can we turn a button press into a flow of electric current in a circuit?
-3. Compute : Can a computer count the number of times a circuit is turned on?
+1. Machine : What if rainfall makes something move?
+2. Switch : What if movement can press a switch?
+3. Compute : What if a computer can count and record the switch presses?
 
 ## Plan Structure
 * 2 x sessions each lasting 75 mins.
