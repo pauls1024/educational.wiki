@@ -35,17 +35,27 @@ Can we automate?
     1. Put another 100ml of water into the bottle.  Measure the depth now ____________mm
     1. Fill in the blanks.  We poured 100ml of water into the bottle and the depth increased by ___________ mm
     1. Rearrange the sentence above.  If _____________ mm of rain land in the bottle then we will have caught another 100 ml of water.
-2. Think about how to make a machine that can push a button when it collects 100ml of water, and then resets itself ready for the next go. Play with the see-saw like device, water wheel, scales etc and try to figure out how we could use them.  Sketch your ideas.
+1. Look at the picture of a seesaw contraption.  
+    1. Can you make one from the parts available?
+    1. What happens when a bucket fills up?
+    1. How much water do you need to add to a bucket to make it tip?
+2. Think about how to make a machine that can push a button every whenever 100ml of water is poured onto it.
+    1. Play with the see-saw like device, water wheel, scales etc and try to figure out how we could use them.
+    1. Sketch your ideas.
 
 ### Problem 2: Switch
-* Resources : bulb, battery, switch, foil, blunt nail, pencil, plastic, clothes peg, paper-clip, wire
+* Resources : bulb, battery, switch, foil, blunt nail, pencil, plastic, clothes peg, paper-clip, wire, marble, wires, crocodile clips, paperclips.
 * Teacher Notes
 * Worksheet
 
 1. Use a battery pack, bulb, and connectors to light the bulb
 1. Add a switch to your circuit so you can turn the light on and off
-1. Can you find out which of the materials are conductive.  Hint: if you put them in your circuit does the bulb still light up : tin foil, pencil, your finger
-1. Can you make a switch
+1. Can you find out which of the materials are conductive.  Hint: if you put them in your circuit does the bulb still light up : tin foil, pencil, your finger, clothes peg, marble
+1. Can you make a switch ... 
+    1. can you make a press switch to turn the light on when you press it?
+    1. can you make a press switch to turn the light off when you press it?
+    1. can you make a switch that makes a light come on when you tilt it?
+    1.  
 1. Sketch your switch ideas
 
 
