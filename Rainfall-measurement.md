@@ -70,11 +70,15 @@ Can we automate?
     1. Load the example program: Click "File", then click "Open", click "DromoreRd", click "GPIOExample"
     1. If you get really muddled up later on you can reopen this example program to start again and have another go.
 1. Look at the program and the board connected to the computer
-    1. pin8 of the computer is connected to the yellow wire and the switch.  What happens if you press the switch?
+    1. pin8 of the computer is connected to the yellow wire and the switch.  
+    1. pin11 of the computer is connectd to the little light (LED) on the board
+    1. Click the Green Flag to start the program.  The LED on the board should blink 3 times.  Can you find the section of the program that repeats 3 times to make the LED blink?
+    1. What happens if you press the switch?
     1. look at the program, watch Scratch to see what he says, watch the little light (LED) on the board.  Press the button a few more times.
     1. can you change the program so that Scratch changes costume when you press the button, and changes back when you let go?
     1. can you change the program so that the timer is reset when it becomes greater than 20 seconds?
     1. can you change the code so that the counter is reset when the timer is reset?
     1. can you add some code so that Scratch says "Ouch" if you press the button more than 10 times in 20 seconds?
+    1. What else can you do ....
 
 
