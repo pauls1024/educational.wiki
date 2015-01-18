@@ -29,3 +29,13 @@ When first boot is complete go to the TerminalLXC and then
 apt-get update
 apt-get upgrade
 ```
+
+Disable desktop sleep: ref [[http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/gui/disable-screen-sleep]]
+```
+sudo nano /etc/lightdm/lightdm.conf
+```
+Add the following lines to the [SeatDefaults] section:
+```
+# don't sleep the screen
+xserver-command=X -s 0 dpms
+```
