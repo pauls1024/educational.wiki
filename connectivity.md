@@ -1,5 +1,5 @@
 + RJ45 Ethernet
-+ USB WiFi
++ [[USB WiFi]]
 + USB bluetooth
 + SPI serial
 + I2C 
