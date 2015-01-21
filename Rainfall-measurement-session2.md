@@ -1,7 +1,9 @@
 
 ###Take apart and examine the maplin tipping bucket rain gauge.  
 How much water makes it tip?
+
 What area is the funnel top?
+
 So how many mm rain makes it tip?
 
 Can you see how switch works ... reed switch
