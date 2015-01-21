@@ -31,7 +31,16 @@ panel, regulator, fuse, cig lighter socket, usb charger adapter, usb lead, pi.
 ###Internet Connectivity 
 : 3g dongle, wifi, ethernet, move the sd card ...
 
+###Housing and Placement
  
 ###Data analysis / graphs etc
 
 ###Availability Monitoring
+
+###Other Gauges / Sensors:
+1. wind speed (pulse count)
+2. temperature (ADC)
+3. light level (ADC)
+4. humidity  (ADC)
+
+ADC MP3008 SPI interface to Pi
