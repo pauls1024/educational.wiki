@@ -43,5 +43,6 @@ panel, regulator, fuse, cig lighter socket, usb charger adapter, usb lead, pi.
 2. temperature (ADC)
 3. light level (ADC)
 4. humidity  (ADC)
+5. 12V battery monitor (ADC)
 
 ADC MP3008 SPI interface to Pi
