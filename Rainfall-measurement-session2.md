@@ -43,8 +43,9 @@ ref https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-l
 ###Other Gauges / Sensors:
 1. wind speed (pulse count)  ref http://www.maplin.co.uk/p/maplin-replacement-anemometer-for-n25fr-n76nf £2.49
 2. temperature (ADC) dht11  ref https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging/overview
-3. light level (ADC)
+3. light level (ADC) Light Dependant Resistor (LDR)
 4. humidity  (ADC) dht11
-5. 12V battery monitor (ADC)
+5. 12V battery monitor (ADC) voltage divider
+6. wind direction ?
 
 ADC MCP3008 SPI interface to Pi
