@@ -36,14 +36,15 @@ panel, regulator, fuse, cig lighter socket, usb charger adapter, usb lead, pi.
 ###Housing and Placement
  
 ###Data analysis / graphs etc
+ref https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging/overview
 
 ###Availability Monitoring
 
 ###Other Gauges / Sensors:
 1. wind speed (pulse count)  ref http://www.maplin.co.uk/p/maplin-replacement-anemometer-for-n25fr-n76nf £2.49
-2. temperature (ADC)
+2. temperature (ADC) dht11  ref https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging/overview
 3. light level (ADC)
-4. humidity  (ADC)
+4. humidity  (ADC) dht11
 5. 12V battery monitor (ADC)
 
 ADC MCP3008 SPI interface to Pi
