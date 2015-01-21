@@ -1,5 +1,6 @@
 
 ###Take apart and examine the maplin tipping bucket rain gauge.  
+ref http://www.maplin.co.uk/p/maplin-replacement-rain-gauge-for-n25frn96fyn96gy-n77nf £4.99
 How much water makes it tip?
 
 * What area is the funnel top?
@@ -45,4 +46,4 @@ panel, regulator, fuse, cig lighter socket, usb charger adapter, usb lead, pi.
 4. humidity  (ADC)
 5. 12V battery monitor (ADC)
 
-ADC MP3008 SPI interface to Pi
+ADC MCP3008 SPI interface to Pi
