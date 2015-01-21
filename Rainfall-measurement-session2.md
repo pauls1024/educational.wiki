@@ -40,7 +40,7 @@ panel, regulator, fuse, cig lighter socket, usb charger adapter, usb lead, pi.
 ###Availability Monitoring
 
 ###Other Gauges / Sensors:
-1. wind speed (pulse count)
+1. wind speed (pulse count)  ref http://www.maplin.co.uk/p/maplin-replacement-anemometer-for-n25fr-n76nf £2.49
 2. temperature (ADC)
 3. light level (ADC)
 4. humidity  (ADC)
