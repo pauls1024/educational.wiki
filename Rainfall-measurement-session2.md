@@ -24,6 +24,7 @@ Can we make the whole thing self contained.... power required is 0.5A at 5V = 2.
 Powering from a 12V battery would be approx 0.25A.  => 6Ah per day.  42Ah for the week.
 Solar panel 10W + regulator ...
 
+or 2 battery, remote charge, swap regularly ...
 
 panel, regulator, fuse, cig lighter socket, usb charger adapter, usb lead, pi.
 
