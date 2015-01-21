@@ -1,11 +1,12 @@
-Take apart and examine the maplin tipping bucket rain gauge.  
+
+###Take apart and examine the maplin tipping bucket rain gauge.  
 How much water makes it tip?
 What area is the funnel top?
 So how many mm rain makes it tip?
 
 Can you see how switch works ... reed switch
 
-Raspberry Pi Python Computer programming / algorithm
+###Raspberry Pi Python Computer programming / algorithm
 
 1.  whenever the switch voltage falls
 1.  add bucket volume to totvolume
@@ -17,3 +18,20 @@ Raspberry Pi Python Computer programming / algorithm
 1.  whenever timer reaches 2 hours
 1.  send locally cached data to google spreadsheet
 
+
+###Power budget:
+Can we make the whole thing self contained.... power required is 0.5A at 5V = 2.5W.  24 hr per day.  7 days.
+Powering from a 12V battery would be approx 0.25A.  => 6Ah per day.  42Ah for the week.
+Solar panel 10W + regulator ...
+
+
+panel, regulator, fuse, cig lighter socket, usb charger adapter, usb lead, pi.
+
+
+###Internet Connectivity 
+: 3g dongle, wifi, ethernet, move the sd card ...
+
+ 
+###Data analysis / graphs etc
+
+###Availability Monitoring
