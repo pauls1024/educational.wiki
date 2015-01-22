@@ -8,7 +8,7 @@ How much water makes it tip?
 * Can you see how switch works ... reed switch
 
 ###Raspberry Pi Python Computer programming / algorithm
-
+[[detail notes]]
 1.  whenever the switch voltage falls
 1.  add bucket volume to totvolume
 
