@@ -36,4 +36,15 @@ If 10W solar panel delivers 300mA at 12V for 2 hours per day then I get 0.6Ah pe
 
 So if 6Ah of battery capacity gave me 6 days usage then I use 1Ah per day... if I charge 0.6Ah per day then I use 0.4Ah per day from the battery, so if I start with 6Ah on the battery and use 0.4Ah per day then I would get 6/0.4 days = 14 days using the UBEC, the Pi A+, a 12Ah battery and a 10W panel
 
-##
+##Pi A+ config & Program
+start in commandline (no X GUI), disable HDMI display
+USB wifi on only when sending burst of data?
+start monitor program on boot, start sshd on boot?
+
+every 30 mins:
+turn on relay to turn on power to monitor board power each 30 mins to take samples of light, battery voltage, temperature
+monitor interrupts from rainfall gauge continuously every 30 mins send check the rainfall counter and rest it 
+append latest readings to local CSV file
+every 30 mins connect to wifi
+set clock when connected to wifi
+send latest data samples when connected to wifi
