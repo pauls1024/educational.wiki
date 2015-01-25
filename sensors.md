@@ -11,3 +11,6 @@ Sensors include:
 + microphone
 + light level (LDR)
 + iR
+
+
+for DHT11 temperature / humidity sensor ref https://github.com/adafruit/Adafruit_Python_DHT 
