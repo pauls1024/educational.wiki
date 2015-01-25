@@ -14,3 +14,4 @@ Sensors include:
 
 
 for DHT11 temperature / humidity sensor ref https://github.com/adafruit/Adafruit_Python_DHT 
+for MCP3008 ADC use py-spidev ref [[https://github.com/doceme/py-spidev]]  [[http://www.100randomtasks.com/simple-spi-on-raspberry-pi]]
