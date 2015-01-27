@@ -49,3 +49,6 @@ ref https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-l
 6. wind direction ?
 
 ADC MCP3008 SPI interface to Pi
+
+
+Weather sensors ref : [[https://www.sparkfun.com/datasheets/Sensors/Weather/Weather%20Sensor%20Assembly..pdf]]
