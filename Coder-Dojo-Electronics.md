@@ -1,5 +1,5 @@
 
-
+## Course Outline
 1.  Torch Circuit
 2. LED Circuit
 3. Scratch / Python flashing LED
@@ -13,7 +13,7 @@
 
 10. ...?
 
-
+## Further Ideas:
 * movement : motors, electro-magnet 
 * measurement : 
 *  adc : light. 
