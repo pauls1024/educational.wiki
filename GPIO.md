@@ -8,4 +8,4 @@ Diagram includes BCM GPIO references (GPIO.BCM), common functions, Header GPIO r
 
 Note there is also a ModelB+ ... I don't have any of them yet.
 
-(Coder Dojo Electronics)
+[[Coder Dojo Electronics]]
