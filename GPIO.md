@@ -7,3 +7,5 @@ In the image above, you’ll see that Pin 5 is GPIO01/03. This means that a v.1 
 Diagram includes BCM GPIO references (GPIO.BCM), common functions, Header GPIO references, and Pin numbers (GPIO.BOARD).
 
 Note there is also a ModelB+ ... I don't have any of them yet.
+
+[Coder Dojo Electronics]
