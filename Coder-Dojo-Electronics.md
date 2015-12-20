@@ -14,8 +14,9 @@
 10. ...?
 
 
-motors, 
-adc : light. 
-SPI /I2C: temp, humidity, 
-switch counting : anemometer, rainfall
-
+*movement : motors, electro-magnet 
+*measurement : 
+** adc : light. 
+** SPI /I2C: temp, humidity, 
+** switch counting : anemometer, rainfall
+*signalling : iR, spi, i2c ...
