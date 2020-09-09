@@ -7,7 +7,7 @@ wget http://goo.gl/xzJlz7 -O isgh6.sh
 sudo bash isgh6.sh
 ```
 
-[[http://wiki.scratch.mit.edu/wiki/Remote_Sensor_Connections]]
+[[https://en.scratch-wiki.info/wiki/Remote_Sensor_Connections]]
 When starting a new project you need to enable remote sensors...
 + Go to Sensing
 + right click on "slider sensor value"
